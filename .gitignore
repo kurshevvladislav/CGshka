@@ -1,0 +1,12 @@
+/Задание и данные материалы/
+
+.vs/
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+/bin/
+/obj/
+/out/
+/logs/
