@@ -6,7 +6,15 @@
 *.suo
 *.sln.docstates
 
-/bin/
-/obj/
-/out/
-/logs/
+x64/
+[Dd]ebug/
+[Rr]elease/
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.lastbuildstate
+*.exp
+*.cso
+
+/temp/

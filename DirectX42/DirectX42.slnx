@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DirectX42/DirectX42.vcxproj" Id="b6222d10-a96a-4c8a-8649-4656387b7da6" />
+</Solution>
